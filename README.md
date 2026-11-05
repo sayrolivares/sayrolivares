@@ -5,7 +5,7 @@ Computer Science student and data analyst at a financial services startup focuse
 [![GitHub Streak](https://streak-stats.demolab.com?user=sayrolivares)](https://git.io/streak-stats)
 
 ## 🔭 Current focus
-Learning applied Python for data science and ML: clean EDA, reproducible notebooks, basic modeling, and production-ready pipelines with testing and CI.
+Finishing my career, to be honest. Then a master's in computer science with emphasis on AI research. I also build tools for musicians! That's under development though, but the metronome and tuner are live now.
 
 ## 👨‍💻 Skills & tools
 - **Languages:** SQL, Python, Java and R
