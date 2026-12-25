@@ -3,12 +3,11 @@
 Computer Science major and data analyst in financial services. I write code, but what I actually care about is the mathematics underneath it.
 
 ## 🔭 Current focus
-Finishing my degree, then a master's in computer science with an emphasis on AI research. Alongside that I'm building tools for musicians, the metronome and tuner are live, the rest is still cooking.
+Finishing my degree, then a master's in computer science with an emphasis on quantum computing and AI research.
 
 ## 🧠 What I'm studying (and why it's not on the "skills" list)
-I don't lead with a language inventory because knowing Python, R, or SQL is table stakes - the interesting question is what you can prove, model, and reason about. So here's what I'm actually investing in:
 
-- **Lambda calculus** - the formal model of computation, the thing every functional language is built on top of.
+- **Quantum computing** - a field that uses quantum mechanics to process information in ways classical computers cannot.
 - **Category theory** - the abstract algebra of structure itself.
 - **Automata & computability theory** - the limits of what computation can do.
 - **Mathematical structures** - algebras, orders, lattices, monoids; the vocabulary I want for everything I build.
@@ -24,15 +23,6 @@ I don't lead with a language inventory because knowing Python, R, or SQL is tabl
 
 ### Unrelated project
 - **[Grelova](https://github.com/sayrolivares/grelova)** - A professional metronome and tuner for musicians
-
-## 🗺️ What's next (project roadmap)
-These are the builds I'm planning, in order, each one doubling as a lab for the theory above:
-
-1. Mini interpreter - a small programming language with lexer, parser, evaluator, and reduction rules. Ties directly to lambda calculus and automata.
-2. Mathematical structures library - a Haskell library of algebras, monoids, lattices, and morphisms, with laws checked as properties.
-3. Symbolic mathematics engine - manipulate expressions symbolically rather than numerically: simplification, differentiation, algebraic rewriting.
-4. Probabilistic simulation engine - model stochastic processes and sample from distributions, the applied-probability side of AI research.
-5. Property verification engine (advanced) - a small theorem/property checking system, the endgame of the correctness obsession.
 
 ## 📫 Contact
 **Twitter:** [segfaultetude](https://x.com/segfaultetude)
